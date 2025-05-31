@@ -1,0 +1,4 @@
+cffi==1.17.1
+pillow==11.2.1
+pycparser==2.22
+raylib==5.5.0.2
